@@ -2,13 +2,13 @@
 
 Lupo is a plumbing business offering plumbing services. The brand name 'Lupo' (meaning 'wolf' in Italian) suggests a bold and strong identity, potentially conveying reliability, sharpness, and professionalism in the plumbing industry.
 
-Source: https://lupo-19350e2f.zappy5.app
+Source: https://example.com
 
 ---
 
 ## אינסטלטורים אמינים שתמיד כאן — Lupo
 
-URL: https://lupo-19350e2f.zappy5.app
+URL: https://example.com
 Description: מחפשים אינסטלטור מקצועי וזמין? Lupo מביאים לכם שירותי אינסטלציה מהימנים, חדים ומהירים 24/7. מתקנים כל תקלה, צנרת, ביוב ועוד. התקשרו עכשיו וקבלו פתרון מיידי!
 
 אינסטלטורים אמינים שתמיד כאן — Lupo
@@ -579,7 +579,7 @@ Description: מחפשים אינסטלטור מקצועי וזמין? Lupo מב�
 
 ## תתקדמו, אנחנו פותרים הכול — Lupo
 
-URL: https://lupo-19350e2f.zappy5.app/services
+URL: https://example.com/services
 Description: מסתימות ביוב ועד תיקוני צנרת מורכבים: Lupo מציעים מגוון שירותי אינסטלציה מתקדמים בכל שעות היממה. המומחים שלנו מחכים לאתגר שלכם — צרו קשר עוד היום!
 
 תתקדמו, אנחנו פותרים הכול — Lupo
@@ -1177,7 +1177,7 @@ Description: מסתימות ביוב ועד תיקוני צנרת מורכבים
 
 ## הזאבים ששומרים על הבית שלכם — Lupo
 
-URL: https://lupo-19350e2f.zappy5.app/about
+URL: https://example.com/about
 Description: מי אנחנו? Lupo זה צוות אינסטלטורים מנוסים עם גישה בלתי מתפשרת לאיכות. למדו איך הפכנו לשם הכי חד בענף, עם אלפי לקוחות מרוצים. בואו להכיר אותנו מקרוב!
 
 הזאבים ששומרים על הבית שלכם — Lupo
@@ -1728,7 +1728,7 @@ Lupo נולדה מתוך חזון פשוט: להביא מקצועיות ושקי
 
 ## התיקון מתחיל בשיחה אחת — Lupo
 
-URL: https://lupo-19350e2f.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים אינסטלטור דחוף? השאירו פרטים או חייגו אלינו עכשיו! Lupo זמינים עבורכם בכל שעה, עם שירות אדיב ומחירים הוגנים. אל תתנו לנזילה לחכות — פנו אלינו!
 
 התיקון מתחיל בשיחה אחת — Lupo
@@ -2096,7 +2096,7 @@ Lupo מעניקה שירותי אינסטלציה מקיפים באזורי המ
 
 ## מדיניות פרטיות
 
-URL: https://lupo-19350e2f.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2361,7 +2361,7 @@ Lupo ("החברה", "אנו", "שלנו") מחויבת להגן על פרטיו�
 
 ## הצהרת נגישות
 
-URL: https://lupo-19350e2f.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2635,7 +2635,7 @@ Lupo מחויבת להנגיש את השירותים לכלל הציבור. אנ
 
 ## תנאי שימוש
 
-URL: https://lupo-19350e2f.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2928,7 +2928,7 @@ Lupo מספקת Plumbing דרך האתר. השירותים כפופים לתנא
 
 ## תודה על פנייתך | Lupo
 
-URL: https://lupo-19350e2f.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Lupo - תודה על פנייתך | Lupo
 
 תודה על פנייתך | Lupo
