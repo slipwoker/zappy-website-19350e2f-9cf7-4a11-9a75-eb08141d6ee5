@@ -1,0 +1,82 @@
+# Lupo — Generative Engine Optimization Map
+
+> Lupo is a plumbing business offering plumbing services. The brand name 'Lupo' (meaning 'wolf' in Italian) suggests a bold and strong identity, potentially conveying reliability, sharpness, and professionalism in the plumbing industry.
+
+---
+
+## Pages
+
+### בית
+https://lupo-19350e2f.zappy5.app
+מחפשים אינסטלטור מקצועי וזמין? Lupo מביאים לכם שירותי אינסטלציה מהימנים, חדים ומהירים 24/7. מתקנים כל תקלה, צנרת, ביוב ועוד. התקשרו עכשיו וקבלו פתרון מיידי!
+
+### שירותים
+https://lupo-19350e2f.zappy5.app/services
+מסתימות ביוב ועד תיקוני צנרת מורכבים: Lupo מציעים מגוון שירותי אינסטלציה מתקדמים בכל שעות היממה. המומחים שלנו מחכים לאתגר שלכם — צרו קשר עוד היום!
+
+### אודות
+https://lupo-19350e2f.zappy5.app/about
+מי אנחנו? Lupo זה צוות אינסטלטורים מנוסים עם גישה בלתי מתפשרת לאיכות. למדו איך הפכנו לשם הכי חד בענף, עם אלפי לקוחות מרוצים. בואו להכיר אותנו מקרוב!
+
+### צור קשר
+https://lupo-19350e2f.zappy5.app/contact
+צריכים אינסטלטור דחוף? השאירו פרטים או חייגו אלינו עכשיו! Lupo זמינים עבורכם בכל שעה, עם שירות אדיב ומחירים הוגנים. אל תתנו לנזילה לחכות — פנו אלינו!
+
+### תודה על פנייתך | Lupo
+https://lupo-19350e2f.zappy5.app/thank-you
+Lupo - תודה על פנייתך | Lupo
+
+## Legal & Policy
+
+### Privacy Policy
+https://lupo-19350e2f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://lupo-19350e2f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://lupo-19350e2f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://lupo-19350e2f.zappy5.app/contact
+- Endpoint: https://lupo-19350e2f.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Lupo
+Lupo is a plumbing business offering plumbing services. The brand name 'Lupo' (meaning 'wolf' in Italian) suggests a bold and strong identity, potentially conveying reliability, sharpness, and professionalism in the plumbing industry.
+
+## Target Audience
+- מפתחי נדל"ן
+- משפצים ביתיים
+- מנהלי נכסים
+
+## Industry
+Plumbing
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://lupo-19350e2f.zappy5.app/sitemap.xml
+- Robots: https://lupo-19350e2f.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://lupo-19350e2f.zappy5.app/llms-full.txt
